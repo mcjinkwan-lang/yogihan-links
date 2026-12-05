@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "log_endpoint": "",
+  "_note": "쿠팡·오늘의집 '보러가기' 클릭 로그를 받을 n8n 웹훅 주소를 log_endpoint 에 넣고 enabled 를 true 로 바꾸면 즉시 전송됩니다. 비어 있거나 enabled=false 이면 전송하지 않고 window.__yogihanClicks 에만 쌓입니다.",
+  "payload_fields": ["episode_no", "item_code", "platform", "timestamp", "page", "target"],
+  "updated_at": "2026-12-04"
+}
