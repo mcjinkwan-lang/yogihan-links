@@ -6,435 +6,84 @@
     "tagline": "작지만 확실히 유용한 것들",
     "summary_video_url": "https://youtu.be/ZHmrJFns9nc",
     "summary_video_title": "생활 꿀템 27개 총정리",
-    "generated_at": "2026-12-05",
+    "generated_at": "2026-12-10",
     "notice": "이 페이지의 링크는 쿠팡 파트너스 / 오늘의집 큐레이터 활동의 일환으로 일정액의 수수료를 제공받으며, 구매 가격은 동일합니다.",
     "price_notice": "표시 가격은 편별 기준일 확인 시점의 판매가이며, 쿠폰·옵션·재고·시기에 따라 달라질 수 있습니다."
   },
   "episodes": [
     {
-      "episode_no": 18,
-      "episode_title": "주말에 옷장 하나만 정리, 꿀템 3개로 끝",
-      "youtube_url": "https://youtube.com/shorts/-saOpE1Eq1U",
-      "updated_at": "2026-12-05",
-      "total_price": 28700,
-      "items": [
-        {
-          "item_code": "18-1",
-          "name": "무타공 압축봉(옷걸이봉)",
-          "spec": "온새미로 · 못 없이 설치 · 10size",
-          "platform": "ohouse",
-          "price": 7900,
-          "affiliate_url": "https://ozip.me/kfFjyrD?af",
-          "note": "21% 할인 · 정가 10,000원 · 배송 3,000원(4만 원 이상 무료)",
-          "blog_url": null
-        },
-        {
-          "item_code": "18-2",
-          "name": "지퍼 압축 파우치 L/XL",
-          "spec": "THE살림앤코 · 확장형 · 이불·겨울옷 수납",
-          "platform": "ohouse",
-          "price": 10900,
-          "affiliate_url": "https://ozip.me/aw9ozK2?af",
-          "note": "27% 할인 · 정가 15,000원 · 배송 3,000원(7만 원 이상 무료)",
-          "blog_url": null
-        },
-        {
-          "item_code": "18-3",
-          "name": "양말 속옷정리함 1+1 (10칸+15칸)",
-          "spec": "하우스버디 · 국내생산 · 무료배송",
-          "platform": "ohouse",
-          "price": 9900,
-          "affiliate_url": "https://ozip.me/TErsqHo?af",
-          "note": "23% 할인 · 정가 13,000원",
-          "blog_url": null
-        }
-      ]
-    },
-    {
-      "episode_no": 17,
-      "episode_title": "12월 거실, 발끝부터 따뜻해지는 꿀템 3개",
-      "youtube_url": "https://youtube.com/shorts/GPqbPtKi6MU",
-      "updated_at": "2026-12-03",
-      "total_price": 26900,
-      "items": [
-        {
-          "item_code": "17-1",
-          "name": "보온 뽀글이 실내화",
-          "spec": "라벨라코 · 포근한 뽀글이 · 무료배송",
-          "platform": "ohouse",
-          "price": 8100,
-          "affiliate_url": "https://ozip.me/q5nAUtU?af",
-          "note": "8% 할인 · 정가 8,900원",
-          "blog_url": null
-        },
-        {
-          "item_code": "17-2",
-          "name": "극세사 블랭킷 S 75×100cm",
-          "spec": "타카타카 부들따뜻 · S(75×100cm) · 무료배송",
-          "platform": "ohouse",
-          "price": 8900,
-          "affiliate_url": "https://ozip.me/1ShTJag?af",
-          "note": "40% 할인 · 정가 14,900원",
-          "blog_url": null
-        },
-        {
-          "item_code": "17-3",
-          "name": "퓨어 내열유리 티워머",
-          "spec": "키친몰링 · 내열유리 · 전기 티워머",
-          "platform": "ohouse",
-          "price": 9900,
-          "affiliate_url": "https://ozip.me/AowaDHk?af",
-          "note": "23% 할인 · 정가 13,000원 · 배송 3,000원(7만 원 이상 무료)",
-          "blog_url": null
-        }
-      ]
-    },
-    {
-      "episode_no": 16,
-      "episode_title": "12월 자취방 창문 결로·곰팡이, 꿀템 3개로 끝",
-      "youtube_url": "https://youtube.com/shorts/_oVklTTw5Mo",
-      "updated_at": "2026-12-02",
-      "total_price": 26300,
-      "items": [
-        {
-          "item_code": "16-1",
-          "name": "결로방지 물흡수 항균테이프",
-          "spec": "3M 스카치 #2400 EM · 창틀 부착형",
-          "platform": "ohouse",
-          "price": 8800,
-          "affiliate_url": "https://ozip.me/YObsr8g?af",
-          "note": "27% 할인 · 정가 12,100원 · 배송 3,000원(3만 원 이상 무료)",
-          "blog_url": null
-        },
-        {
-          "item_code": "16-2",
-          "name": "접착식 단열벽지 (두께 4mm)",
-          "spec": "벽지나라 · 스티커형 셀프시공 · 결로·곰팡이 방지",
-          "platform": "ohouse",
-          "price": 6400,
-          "affiliate_url": "https://ozip.me/ClWDpl7?af",
-          "note": "11% 할인 · 정가 7,200원(최저 옵션 기준) · 배송 2,800원(10만 원 이상 무료)",
-          "blog_url": null
-        },
-        {
-          "item_code": "16-3",
-          "name": "디지털 온습도계 탁상시계 T023",
-          "spec": "카스 · 온·습도 동시 표시 · 무료배송",
-          "platform": "ohouse",
-          "price": 11100,
-          "affiliate_url": "https://ozip.me/JhAlvl0?af",
-          "note": "13% 할인 · 정가 12,900원",
-          "blog_url": null
-        }
-      ]
-    },
-    {
-      "episode_no": 12,
-      "episode_title": "싱크대·배수구 냄새, 꿀템 3개로 차단",
-      "youtube_url": "https://youtube.com/shorts/iivSiBMRgnA",
+      "episode_no": 1,
+      "episode_title": "자취방에서 이거 안 쓰면 매달 돈 새고 있습니다",
+      "youtube_url": "https://youtube.com/shorts/0eJDcwv3o74",
       "updated_at": "2026-11-30",
-      "total_price": 20590,
+      "total_price": 25210,
       "items": [
         {
-          "item_code": "12-1",
-          "name": "스텐 싱크대 거름망",
-          "spec": "데이나 · 스테인리스 · 음식물 걸름",
+          "item_code": "1-1",
+          "name": "개별 스위치 절전 멀티탭 (6구)",
+          "spec": "위드아이엔씨 · 과부하차단 · 1.5m",
           "platform": "coupang",
-          "price": 6800,
-          "affiliate_url": "https://link.coupang.com/a/i67ZW7dg6e",
-          "note": null,
+          "price": 14900,
+          "affiliate_url": "https://link.coupang.com/a/i5FpMUDLTo",
+          "note": "영상에서는 5천 원대 제품으로 소개, 현재 판매 중인 6구 모델로 연결",
           "blog_url": null
         },
         {
-          "item_code": "12-2",
-          "name": "냄새차단 걸이형 음식물 쓰레기통 8.5L",
-          "spec": "앙플러스 · 8.5L · 싱크대 도어 걸이형",
+          "item_code": "1-2",
+          "name": "자석식 케이블 홀더 6개",
+          "spec": "히키스 · 마그네틱 · 화이트",
           "platform": "coupang",
-          "price": 9700,
-          "affiliate_url": "https://link.coupang.com/a/i671vUG5T2",
-          "note": null,
+          "price": 3700,
+          "affiliate_url": "https://link.coupang.com/a/i5FWZrn1MW",
+          "note": "영상에서는 3천 원대로 소개, 같은 용도 상품으로 연결",
           "blog_url": null
         },
         {
-          "item_code": "12-3",
-          "name": "배수관 세정제 450ml",
-          "spec": "홈스타 매직펑펑 울트라겔 · 450ml",
+          "item_code": "1-3",
+          "name": "문걸이 틈새 수납랙",
+          "spec": "리템 2in1 도어 월포켓 · 다크그레이",
           "platform": "coupang",
-          "price": 4090,
-          "affiliate_url": "https://link.coupang.com/a/i68gcG7XOK",
-          "note": "영상 후보 상품(680ml) 대신 같은 브랜드 단품으로 연결",
+          "price": 6610,
+          "affiliate_url": "https://link.coupang.com/a/i5FXTpBhN6",
+          "note": "영상에서는 6천 원대로 소개, 같은 용도 상품으로 연결",
           "blog_url": null
         }
       ]
     },
     {
-      "episode_no": 11,
-      "episode_title": "창틀 먼지·바닥 머리카락, 꿀템 3개로 1분 청소",
-      "youtube_url": "https://youtube.com/shorts/eewM0lY3XTM",
+      "episode_no": 2,
+      "episode_title": "자취방 은근한 스트레스 3개, 다 합쳐도 2만 원",
+      "youtube_url": "https://youtube.com/shorts/5tx6Gfj1nTk",
       "updated_at": "2026-11-30",
-      "total_price": 20640,
+      "total_price": 22190,
       "items": [
         {
-          "item_code": "11-1",
-          "name": "창틀 틈새 청소솔 10개",
-          "spec": "더포인트 · 10개입 · 민트",
+          "item_code": "2-1",
+          "name": "싱크대 배수구 냄새차단 트랩 60~65mm",
+          "spec": "실리콘 · 60~65mm · 1개",
           "platform": "coupang",
-          "price": 4900,
-          "affiliate_url": "https://link.coupang.com/a/i67UJC1LxI",
+          "price": 5000,
+          "affiliate_url": "https://link.coupang.com/a/i5Ftyb54RU",
           "note": null,
           "blog_url": null
         },
         {
-          "item_code": "11-2",
-          "name": "극세사 먼지떨이 대형",
-          "spec": "코멧 · 대형 · 극세사",
+          "item_code": "2-2",
+          "name": "실리콘 물빠짐 식기건조 매트",
+          "spec": "히어블 · 그레이 · 1개",
           "platform": "coupang",
-          "price": 6840,
-          "affiliate_url": "https://link.coupang.com/a/i67WSYo1sG",
-          "note": null,
+          "price": 9290,
+          "affiliate_url": "https://link.coupang.com/a/i5FuHSVrq0",
+          "note": "영상 제작 시 6,990원 → 현재 9,290원",
           "blog_url": null
         },
         {
-          "item_code": "11-3",
-          "name": "테이프클리너 (본품+리필)",
-          "spec": "휘모 · 반려동물 털 제거 · 색상 옵션",
-          "platform": "coupang",
-          "price": 8900,
-          "affiliate_url": "https://link.coupang.com/a/i67YsvHKM0",
-          "note": null,
-          "blog_url": null
-        }
-      ]
-    },
-    {
-      "episode_no": 10,
-      "episode_title": "빨래 늘고 옷장 무너질 때, 꿀템 3개로 해결",
-      "youtube_url": "https://youtube.com/shorts/kDBwurWQphU",
-      "updated_at": "2026-11-30",
-      "total_price": 21930,
-      "items": [
-        {
-          "item_code": "10-1",
-          "name": "세탁망 6종 세트",
-          "spec": "무형광 · 사각·원통 6종",
-          "platform": "coupang",
-          "price": 8900,
-          "affiliate_url": "https://link.coupang.com/a/i5FTuhWx3I",
-          "note": "영상 속 브랜드(리노아) 대신 같은 규격 6종 세트로 연결",
-          "blog_url": null
-        },
-        {
-          "item_code": "10-2",
-          "name": "다용도 스텐 양말 건조대 20구",
-          "spec": "20구 · 스테인리스 · 크림화이트",
-          "platform": "coupang",
-          "price": 9680,
-          "affiliate_url": "https://link.coupang.com/a/i5FUJVm2Pk",
-          "note": "같은 규격(20구 스텐) 상품으로 연결",
-          "blog_url": null
-        },
-        {
-          "item_code": "10-3",
-          "name": "벨벳 논슬립 옷걸이 10개",
-          "spec": "코멧 홈 · 화이트 · 10개",
-          "platform": "coupang",
-          "price": 3350,
-          "affiliate_url": "https://link.coupang.com/a/i5FVLuFnS8",
-          "note": null,
-          "blog_url": null
-        }
-      ]
-    },
-    {
-      "episode_no": 9,
-      "episode_title": "책상 좁고 선 엉킨 자취방, 꿀템 3개로 정리",
-      "youtube_url": "https://youtube.com/shorts/NA4-1Jv9cRg",
-      "updated_at": "2026-11-30",
-      "total_price": 21520,
-      "items": [
-        {
-          "item_code": "9-1",
-          "name": "휴대용 노트북 거치대 (접이식)",
-          "spec": "나인비 · 다크그레이 · 접이식",
-          "platform": "coupang",
-          "price": 9800,
-          "affiliate_url": "https://link.coupang.com/a/i5FP6WL7tI",
-          "note": null,
-          "blog_url": null
-        },
-        {
-          "item_code": "9-2",
-          "name": "무선 핸드 책상 청소기",
-          "spec": "LONGET · 초강력 흡입 · 흰색",
-          "platform": "coupang",
-          "price": 8820,
-          "affiliate_url": "https://link.coupang.com/a/i5FQ1Ix8nI",
-          "note": null,
-          "blog_url": null
-        },
-        {
-          "item_code": "9-3",
-          "name": "벨크로 케이블 타이 3종 세트",
-          "spec": "엔더 · 블랙+화이트+그레이",
-          "platform": "coupang",
-          "price": 2900,
-          "affiliate_url": "https://link.coupang.com/a/i5FSaX2hC8",
-          "note": null,
-          "blog_url": null
-        }
-      ]
-    },
-    {
-      "episode_no": 8,
-      "episode_title": "현관 좁고 신발 냄새 나는 집, 꿀템 3개로 해결",
-      "youtube_url": "https://youtube.com/shorts/NLJffdj-YyI",
-      "updated_at": "2026-11-30",
-      "total_price": 26090,
-      "items": [
-        {
-          "item_code": "8-1",
-          "name": "좁은 현관 미니 신발장 정리대 45cm",
-          "spec": "아크배라 · 45cm · 3단 · 블랙",
-          "platform": "coupang",
-          "price": 10900,
-          "affiliate_url": "https://link.coupang.com/a/i5FMFu0Ss0",
-          "note": "2단 품절로 3단 연결 · 영상 제작 시 8,900원 → 현재 10,900원",
-          "blog_url": null
-        },
-        {
-          "item_code": "8-2",
-          "name": "대나무 숯 신발 제습 탈취팩 75g",
-          "spec": "75g × 3세트 · 제습·탈취",
-          "platform": "coupang",
-          "price": 9590,
-          "affiliate_url": "https://link.coupang.com/a/i5FNOHl32y",
-          "note": null,
-          "blog_url": null
-        },
-        {
-          "item_code": "8-3",
-          "name": "무타공 흡착식 차키 걸이",
-          "spec": "Briturn · 흡착식 · 그레이",
-          "platform": "coupang",
-          "price": 5600,
-          "affiliate_url": "https://link.coupang.com/a/i5FOO0SjsG",
-          "note": null,
-          "blog_url": null
-        }
-      ]
-    },
-    {
-      "episode_no": 6,
-      "episode_title": "침실 밤이 편해지는 꿀템 3개, 다 합쳐도 2만 2천 원대",
-      "youtube_url": "https://youtube.com/shorts/exoBHQ1taMM",
-      "updated_at": "2026-11-30",
-      "total_price": 22790,
-      "items": [
-        {
-          "item_code": "6-1",
-          "name": "무선 LED 미니 스탠드 무드등",
-          "spec": "CODE9 · 충전식 · 실린더+골드",
-          "platform": "coupang",
-          "price": 8320,
-          "affiliate_url": "https://link.coupang.com/a/i5FHJe63bw",
-          "note": null,
-          "blog_url": null
-        },
-        {
-          "item_code": "6-2",
-          "name": "미니 USB 가습기 BUYON-HP950",
-          "spec": "네오투엠 · USB 전원 · 필터 포함",
-          "platform": "coupang",
-          "price": 9310,
-          "affiliate_url": "https://link.coupang.com/a/i5FIDdUVUa",
-          "note": null,
-          "blog_url": null
-        },
-        {
-          "item_code": "6-3",
-          "name": "침대시트 고정 집게 8개",
-          "spec": "코멧 홈 · 화이트 · 8개",
-          "platform": "coupang",
-          "price": 5160,
-          "affiliate_url": "https://link.coupang.com/a/i5FJT6flF6",
-          "note": null,
-          "blog_url": null
-        }
-      ]
-    },
-    {
-      "episode_no": 5,
-      "episode_title": "욕실 물때·습기 잡는 꿀템 3개, 다 합쳐도 2만 3천 원대",
-      "youtube_url": "https://youtube.com/shorts/IIn6B-JzUEs",
-      "updated_at": "2026-11-30",
-      "total_price": 19480,
-      "items": [
-        {
-          "item_code": "5-1",
-          "name": "규조토 칫솔꽂이 (화이트)",
-          "spec": "아르앤유 · 규조토 · 화이트",
-          "platform": "coupang",
-          "price": 5700,
-          "affiliate_url": "https://link.coupang.com/a/i5FEf5pYtM",
-          "note": "영상 속 브랜드(픽앤굿) 대신 같은 타입 상품으로 연결",
-          "blog_url": null
-        },
-        {
-          "item_code": "5-2",
-          "name": "180도 물기제거 밀대 2단 롱 스퀴지 35cm",
-          "spec": "대한 워터제로 · 여분 스퀴지 포함",
-          "platform": "coupang",
-          "price": 5800,
-          "affiliate_url": "https://link.coupang.com/a/i5FFy5UpZk",
-          "note": null,
-          "blog_url": null
-        },
-        {
-          "item_code": "5-3",
-          "name": "무타공 드라이기 거치대",
-          "spec": "루엔코리아 · 접착식 · 블랙",
-          "platform": "coupang",
-          "price": 7980,
-          "affiliate_url": "https://link.coupang.com/a/i5FGulwotU",
-          "note": null,
-          "blog_url": null
-        }
-      ]
-    },
-    {
-      "episode_no": 4,
-      "episode_title": "주방·냉장고 정리 꿀템 3개, 다 합쳐도 2만 원대",
-      "youtube_url": "https://youtube.com/shorts/8IhD7wR7A0g",
-      "updated_at": "2026-11-30",
-      "total_price": 20970,
-      "items": [
-        {
-          "item_code": "4-1",
-          "name": "실리콘 지퍼백 700ml",
-          "spec": "락앤락 · 700ml · 블루",
+          "item_code": "2-3",
+          "name": "2 in 1 충전식 보풀제거기 TLR-350",
+          "spec": "미니홈 · 충전식 · 화이트",
           "platform": "coupang",
           "price": 7900,
-          "affiliate_url": "https://link.coupang.com/a/i5FAPnmQ56",
-          "note": null,
-          "blog_url": null
-        },
-        {
-          "item_code": "4-2",
-          "name": "냉장고 문짝 정리 칸막이 5개",
-          "spec": "다온이네 · 클립고정형 · 화이트",
-          "platform": "coupang",
-          "price": 8620,
-          "affiliate_url": "https://link.coupang.com/a/i5FB0TK8Wb",
-          "note": null,
-          "blog_url": null
-        },
-        {
-          "item_code": "4-3",
-          "name": "선풍기 청소솔 틈새브러쉬 세트",
-          "spec": "별오점 · 청소솔 4p + 틈새브러쉬 4p",
-          "platform": "coupang",
-          "price": 4450,
-          "affiliate_url": "https://link.coupang.com/a/i5FCT2rSBo",
+          "affiliate_url": "https://link.coupang.com/a/i5FvKCcNsy",
           "note": null,
           "blog_url": null
         }
@@ -480,79 +129,599 @@
       ]
     },
     {
-      "episode_no": 2,
-      "episode_title": "자취방 은근한 스트레스 3개, 다 합쳐도 2만 원",
-      "youtube_url": "https://youtube.com/shorts/5tx6Gfj1nTk",
+      "episode_no": 4,
+      "episode_title": "주방·냉장고 정리 꿀템 3개, 다 합쳐도 2만 원대",
+      "youtube_url": "https://youtube.com/shorts/8IhD7wR7A0g",
       "updated_at": "2026-11-30",
-      "total_price": 22190,
+      "total_price": 20970,
       "items": [
         {
-          "item_code": "2-1",
-          "name": "싱크대 배수구 냄새차단 트랩 60~65mm",
-          "spec": "실리콘 · 60~65mm · 1개",
+          "item_code": "4-1",
+          "name": "실리콘 지퍼백 700ml",
+          "spec": "락앤락 · 700ml · 블루",
           "platform": "coupang",
-          "price": 5000,
-          "affiliate_url": "https://link.coupang.com/a/i5Ftyb54RU",
+          "price": 7900,
+          "affiliate_url": "https://link.coupang.com/a/i5FAPnmQ56",
           "note": null,
           "blog_url": null
         },
         {
-          "item_code": "2-2",
-          "name": "실리콘 물빠짐 식기건조 매트",
-          "spec": "히어블 · 그레이 · 1개",
+          "item_code": "4-2",
+          "name": "냉장고 문짝 정리 칸막이 5개",
+          "spec": "다온이네 · 클립고정형 · 화이트",
           "platform": "coupang",
-          "price": 9290,
-          "affiliate_url": "https://link.coupang.com/a/i5FuHSVrq0",
-          "note": "영상 제작 시 6,990원 → 현재 9,290원",
+          "price": 8620,
+          "affiliate_url": "https://link.coupang.com/a/i5FB0TK8Wb",
+          "note": null,
           "blog_url": null
         },
         {
-          "item_code": "2-3",
-          "name": "2 in 1 충전식 보풀제거기 TLR-350",
-          "spec": "미니홈 · 충전식 · 화이트",
+          "item_code": "4-3",
+          "name": "선풍기 청소솔 틈새브러쉬 세트",
+          "spec": "별오점 · 청소솔 4p + 틈새브러쉬 4p",
           "platform": "coupang",
-          "price": 7900,
-          "affiliate_url": "https://link.coupang.com/a/i5FvKCcNsy",
+          "price": 4450,
+          "affiliate_url": "https://link.coupang.com/a/i5FCT2rSBo",
           "note": null,
           "blog_url": null
         }
       ]
     },
     {
-      "episode_no": 1,
-      "episode_title": "자취방에서 이거 안 쓰면 매달 돈 새고 있습니다",
-      "youtube_url": "https://youtube.com/shorts/0eJDcwv3o74",
+      "episode_no": 5,
+      "episode_title": "욕실 물때·습기 잡는 꿀템 3개, 다 합쳐도 2만 3천 원대",
+      "youtube_url": "https://youtube.com/shorts/IIn6B-JzUEs",
       "updated_at": "2026-11-30",
-      "total_price": 25210,
+      "total_price": 19480,
       "items": [
         {
-          "item_code": "1-1",
-          "name": "개별 스위치 절전 멀티탭 (6구)",
-          "spec": "위드아이엔씨 · 과부하차단 · 1.5m",
+          "item_code": "5-1",
+          "name": "규조토 칫솔꽂이 (화이트)",
+          "spec": "아르앤유 · 규조토 · 화이트",
           "platform": "coupang",
-          "price": 14900,
-          "affiliate_url": "https://link.coupang.com/a/i5FpMUDLTo",
-          "note": "영상에서는 5천 원대 제품으로 소개, 현재 판매 중인 6구 모델로 연결",
+          "price": 5700,
+          "affiliate_url": "https://link.coupang.com/a/i5FEf5pYtM",
+          "note": "영상 속 브랜드(픽앤굿) 대신 같은 타입 상품으로 연결",
           "blog_url": null
         },
         {
-          "item_code": "1-2",
-          "name": "자석식 케이블 홀더 6개",
-          "spec": "히키스 · 마그네틱 · 화이트",
+          "item_code": "5-2",
+          "name": "180도 물기제거 밀대 2단 롱 스퀴지 35cm",
+          "spec": "대한 워터제로 · 여분 스퀴지 포함",
           "platform": "coupang",
-          "price": 3700,
-          "affiliate_url": "https://link.coupang.com/a/i5FWZrn1MW",
-          "note": "영상에서는 3천 원대로 소개, 같은 용도 상품으로 연결",
+          "price": 5800,
+          "affiliate_url": "https://link.coupang.com/a/i5FFy5UpZk",
+          "note": null,
           "blog_url": null
         },
         {
-          "item_code": "1-3",
-          "name": "문걸이 틈새 수납랙",
-          "spec": "리템 2in1 도어 월포켓 · 다크그레이",
+          "item_code": "5-3",
+          "name": "무타공 드라이기 거치대",
+          "spec": "루엔코리아 · 접착식 · 블랙",
           "platform": "coupang",
-          "price": 6610,
-          "affiliate_url": "https://link.coupang.com/a/i5FXTpBhN6",
-          "note": "영상에서는 6천 원대로 소개, 같은 용도 상품으로 연결",
+          "price": 7980,
+          "affiliate_url": "https://link.coupang.com/a/i5FGulwotU",
+          "note": null,
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 6,
+      "episode_title": "침실 밤이 편해지는 꿀템 3개, 다 합쳐도 2만 2천 원대",
+      "youtube_url": "https://youtube.com/shorts/exoBHQ1taMM",
+      "updated_at": "2026-11-30",
+      "total_price": 22790,
+      "items": [
+        {
+          "item_code": "6-1",
+          "name": "무선 LED 미니 스탠드 무드등",
+          "spec": "CODE9 · 충전식 · 실린더+골드",
+          "platform": "coupang",
+          "price": 8320,
+          "affiliate_url": "https://link.coupang.com/a/i5FHJe63bw",
+          "note": null,
+          "blog_url": null
+        },
+        {
+          "item_code": "6-2",
+          "name": "미니 USB 가습기 BUYON-HP950",
+          "spec": "네오투엠 · USB 전원 · 필터 포함",
+          "platform": "coupang",
+          "price": 9310,
+          "affiliate_url": "https://link.coupang.com/a/i5FIDdUVUa",
+          "note": null,
+          "blog_url": null
+        },
+        {
+          "item_code": "6-3",
+          "name": "침대시트 고정 집게 8개",
+          "spec": "코멧 홈 · 화이트 · 8개",
+          "platform": "coupang",
+          "price": 5160,
+          "affiliate_url": "https://link.coupang.com/a/i5FJT6flF6",
+          "note": null,
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 8,
+      "episode_title": "현관 좁고 신발 냄새 나는 집, 꿀템 3개로 해결",
+      "youtube_url": "https://youtube.com/shorts/NLJffdj-YyI",
+      "updated_at": "2026-11-30",
+      "total_price": 26090,
+      "items": [
+        {
+          "item_code": "8-1",
+          "name": "좁은 현관 미니 신발장 정리대 45cm",
+          "spec": "아크배라 · 45cm · 3단 · 블랙",
+          "platform": "coupang",
+          "price": 10900,
+          "affiliate_url": "https://link.coupang.com/a/i5FMFu0Ss0",
+          "note": "2단 품절로 3단 연결 · 영상 제작 시 8,900원 → 현재 10,900원",
+          "blog_url": null
+        },
+        {
+          "item_code": "8-2",
+          "name": "대나무 숯 신발 제습 탈취팩 75g",
+          "spec": "75g × 3세트 · 제습·탈취",
+          "platform": "coupang",
+          "price": 9590,
+          "affiliate_url": "https://link.coupang.com/a/i5FNOHl32y",
+          "note": null,
+          "blog_url": null
+        },
+        {
+          "item_code": "8-3",
+          "name": "무타공 흡착식 차키 걸이",
+          "spec": "Briturn · 흡착식 · 그레이",
+          "platform": "coupang",
+          "price": 5600,
+          "affiliate_url": "https://link.coupang.com/a/i5FOO0SjsG",
+          "note": null,
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 9,
+      "episode_title": "책상 좁고 선 엉킨 자취방, 꿀템 3개로 정리",
+      "youtube_url": "https://youtube.com/shorts/NA4-1Jv9cRg",
+      "updated_at": "2026-11-30",
+      "total_price": 21520,
+      "items": [
+        {
+          "item_code": "9-1",
+          "name": "휴대용 노트북 거치대 (접이식)",
+          "spec": "나인비 · 다크그레이 · 접이식",
+          "platform": "coupang",
+          "price": 9800,
+          "affiliate_url": "https://link.coupang.com/a/i5FP6WL7tI",
+          "note": null,
+          "blog_url": null
+        },
+        {
+          "item_code": "9-2",
+          "name": "무선 핸드 책상 청소기",
+          "spec": "LONGET · 초강력 흡입 · 흰색",
+          "platform": "coupang",
+          "price": 8820,
+          "affiliate_url": "https://link.coupang.com/a/i5FQ1Ix8nI",
+          "note": null,
+          "blog_url": null
+        },
+        {
+          "item_code": "9-3",
+          "name": "벨크로 케이블 타이 3종 세트",
+          "spec": "엔더 · 블랙+화이트+그레이",
+          "platform": "coupang",
+          "price": 2900,
+          "affiliate_url": "https://link.coupang.com/a/i5FSaX2hC8",
+          "note": null,
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 10,
+      "episode_title": "빨래 늘고 옷장 무너질 때, 꿀템 3개로 해결",
+      "youtube_url": "https://youtube.com/shorts/kDBwurWQphU",
+      "updated_at": "2026-11-30",
+      "total_price": 21930,
+      "items": [
+        {
+          "item_code": "10-1",
+          "name": "세탁망 6종 세트",
+          "spec": "무형광 · 사각·원통 6종",
+          "platform": "coupang",
+          "price": 8900,
+          "affiliate_url": "https://link.coupang.com/a/i5FTuhWx3I",
+          "note": "영상 속 브랜드(리노아) 대신 같은 규격 6종 세트로 연결",
+          "blog_url": null
+        },
+        {
+          "item_code": "10-2",
+          "name": "다용도 스텐 양말 건조대 20구",
+          "spec": "20구 · 스테인리스 · 크림화이트",
+          "platform": "coupang",
+          "price": 9680,
+          "affiliate_url": "https://link.coupang.com/a/i5FUJVm2Pk",
+          "note": "같은 규격(20구 스텐) 상품으로 연결",
+          "blog_url": null
+        },
+        {
+          "item_code": "10-3",
+          "name": "벨벳 논슬립 옷걸이 10개",
+          "spec": "코멧 홈 · 화이트 · 10개",
+          "platform": "coupang",
+          "price": 3350,
+          "affiliate_url": "https://link.coupang.com/a/i5FVLuFnS8",
+          "note": null,
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 11,
+      "episode_title": "창틀 먼지·바닥 머리카락, 꿀템 3개로 1분 청소",
+      "youtube_url": "https://youtube.com/shorts/eewM0lY3XTM",
+      "updated_at": "2026-11-30",
+      "total_price": 20640,
+      "items": [
+        {
+          "item_code": "11-1",
+          "name": "창틀 틈새 청소솔 10개",
+          "spec": "더포인트 · 10개입 · 민트",
+          "platform": "coupang",
+          "price": 4900,
+          "affiliate_url": "https://link.coupang.com/a/i67UJC1LxI",
+          "note": null,
+          "blog_url": null
+        },
+        {
+          "item_code": "11-2",
+          "name": "극세사 먼지떨이 대형",
+          "spec": "코멧 · 대형 · 극세사",
+          "platform": "coupang",
+          "price": 6840,
+          "affiliate_url": "https://link.coupang.com/a/i67WSYo1sG",
+          "note": null,
+          "blog_url": null
+        },
+        {
+          "item_code": "11-3",
+          "name": "테이프클리너 (본품+리필)",
+          "spec": "휘모 · 반려동물 털 제거 · 색상 옵션",
+          "platform": "coupang",
+          "price": 8900,
+          "affiliate_url": "https://link.coupang.com/a/i67YsvHKM0",
+          "note": null,
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 12,
+      "episode_title": "싱크대·배수구 냄새, 꿀템 3개로 차단",
+      "youtube_url": "https://youtube.com/shorts/iivSiBMRgnA",
+      "updated_at": "2026-11-30",
+      "total_price": 20590,
+      "items": [
+        {
+          "item_code": "12-1",
+          "name": "스텐 싱크대 거름망",
+          "spec": "데이나 · 스테인리스 · 음식물 걸름",
+          "platform": "coupang",
+          "price": 6800,
+          "affiliate_url": "https://link.coupang.com/a/i67ZW7dg6e",
+          "note": null,
+          "blog_url": null
+        },
+        {
+          "item_code": "12-2",
+          "name": "냄새차단 걸이형 음식물 쓰레기통 8.5L",
+          "spec": "앙플러스 · 8.5L · 싱크대 도어 걸이형",
+          "platform": "coupang",
+          "price": 9700,
+          "affiliate_url": "https://link.coupang.com/a/i671vUG5T2",
+          "note": null,
+          "blog_url": null
+        },
+        {
+          "item_code": "12-3",
+          "name": "배수관 세정제 450ml",
+          "spec": "홈스타 매직펑펑 울트라겔 · 450ml",
+          "platform": "coupang",
+          "price": 4090,
+          "affiliate_url": "https://link.coupang.com/a/i68gcG7XOK",
+          "note": "영상 후보 상품(680ml) 대신 같은 브랜드 단품으로 연결",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 16,
+      "episode_title": "12월 자취방 창문 결로·곰팡이, 꿀템 3개로 끝",
+      "youtube_url": "https://youtube.com/shorts/_oVklTTw5Mo",
+      "updated_at": "2026-12-02",
+      "total_price": 26300,
+      "items": [
+        {
+          "item_code": "16-1",
+          "name": "결로방지 물흡수 항균테이프",
+          "spec": "3M 스카치 #2400 EM · 창틀 부착형",
+          "platform": "ohouse",
+          "price": 8800,
+          "affiliate_url": "https://ozip.me/YObsr8g?af",
+          "note": "27% 할인 · 정가 12,100원 · 배송 3,000원(3만 원 이상 무료)",
+          "blog_url": null
+        },
+        {
+          "item_code": "16-2",
+          "name": "접착식 단열벽지 (두께 4mm)",
+          "spec": "벽지나라 · 스티커형 셀프시공 · 결로·곰팡이 방지",
+          "platform": "ohouse",
+          "price": 6400,
+          "affiliate_url": "https://ozip.me/ClWDpl7?af",
+          "note": "11% 할인 · 정가 7,200원(최저 옵션 기준) · 배송 2,800원(10만 원 이상 무료)",
+          "blog_url": null
+        },
+        {
+          "item_code": "16-3",
+          "name": "디지털 온습도계 탁상시계 T023",
+          "spec": "카스 · 온·습도 동시 표시 · 무료배송",
+          "platform": "ohouse",
+          "price": 11100,
+          "affiliate_url": "https://ozip.me/JhAlvl0?af",
+          "note": "13% 할인 · 정가 12,900원",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 17,
+      "episode_title": "12월 거실, 발끝부터 따뜻해지는 꿀템 3개",
+      "youtube_url": "https://youtube.com/shorts/GPqbPtKi6MU",
+      "updated_at": "2026-12-03",
+      "total_price": 26900,
+      "items": [
+        {
+          "item_code": "17-1",
+          "name": "보온 뽀글이 실내화",
+          "spec": "라벨라코 · 포근한 뽀글이 · 무료배송",
+          "platform": "ohouse",
+          "price": 8100,
+          "affiliate_url": "https://ozip.me/q5nAUtU?af",
+          "note": "8% 할인 · 정가 8,900원",
+          "blog_url": null
+        },
+        {
+          "item_code": "17-2",
+          "name": "극세사 블랭킷 S 75×100cm",
+          "spec": "타카타카 부들따뜻 · S(75×100cm) · 무료배송",
+          "platform": "ohouse",
+          "price": 8900,
+          "affiliate_url": "https://ozip.me/1ShTJag?af",
+          "note": "40% 할인 · 정가 14,900원",
+          "blog_url": null
+        },
+        {
+          "item_code": "17-3",
+          "name": "퓨어 내열유리 티워머",
+          "spec": "키친몰링 · 내열유리 · 전기 티워머",
+          "platform": "ohouse",
+          "price": 9900,
+          "affiliate_url": "https://ozip.me/AowaDHk?af",
+          "note": "23% 할인 · 정가 13,000원 · 배송 3,000원(7만 원 이상 무료)",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 18,
+      "episode_title": "주말에 옷장 하나만 정리, 꿀템 3개로 끝",
+      "youtube_url": "https://youtube.com/shorts/-saOpE1Eq1U",
+      "updated_at": "2026-12-05",
+      "total_price": 28700,
+      "items": [
+        {
+          "item_code": "18-1",
+          "name": "무타공 압축봉(옷걸이봉)",
+          "spec": "온새미로 · 못 없이 설치 · 10size",
+          "platform": "ohouse",
+          "price": 7900,
+          "affiliate_url": "https://ozip.me/kfFjyrD?af",
+          "note": "21% 할인 · 정가 10,000원 · 배송 3,000원(4만 원 이상 무료)",
+          "blog_url": null
+        },
+        {
+          "item_code": "18-2",
+          "name": "지퍼 압축 파우치 L/XL",
+          "spec": "THE살림앤코 · 확장형 · 이불·겨울옷 수납",
+          "platform": "ohouse",
+          "price": 10900,
+          "affiliate_url": "https://ozip.me/aw9ozK2?af",
+          "note": "27% 할인 · 정가 15,000원 · 배송 3,000원(7만 원 이상 무료)",
+          "blog_url": null
+        },
+        {
+          "item_code": "18-3",
+          "name": "양말 속옷정리함 1+1 (10칸+15칸)",
+          "spec": "하우스버디 · 국내생산 · 무료배송",
+          "platform": "ohouse",
+          "price": 9900,
+          "affiliate_url": "https://ozip.me/TErsqHo?af",
+          "note": "23% 할인 · 정가 13,000원",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 19,
+      "episode_title": "12월 방 건조·빨래·정전기, 꿀템 3개로 끝",
+      "youtube_url": "https://youtube.com/shorts/cq8zlmLNq74",
+      "updated_at": "2026-12-08",
+      "total_price": 51200,
+      "status": "공개됨 (2026-12-08 19:00)",
+      "items": [
+        {
+          "item_code": "19-1",
+          "name": "All white 초음파가습기 4L",
+          "spec": "무표 · 오늘의집 단독 · 무드등 · 무료배송",
+          "platform": "ohouse",
+          "price": 25900,
+          "affiliate_url": "https://ozip.me/6AK6t6U?af",
+          "note": "56% 할인 · 정가 59,000원 · 12/10(목) 이내 도착 예정",
+          "blog_url": null
+        },
+        {
+          "item_code": "19-2",
+          "name": "주방 자취 다용도 접이식 미니 수건 빨래건조대",
+          "spec": "하우스레시피 · 2colors(화이트/블랙) · 무료배송",
+          "platform": "ohouse",
+          "price": 14500,
+          "affiliate_url": "https://ozip.me/Q0HHmeE?af",
+          "note": "43% 할인 · 정가 25,500원 · 쿠폰가 13,485원",
+          "blog_url": null
+        },
+        {
+          "item_code": "19-3",
+          "name": "정전기 방지 스프레이 100ml 무향",
+          "spec": "니모르 Nimor · fabric spray · 100ml/200ml",
+          "platform": "ohouse",
+          "price": 10800,
+          "affiliate_url": "https://ozip.me/akytLdl?af",
+          "note": "46% 할인 · 정가 20,000원 · 배송 3,000원(5만 원 이상 무료)",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 20,
+      "episode_title": "가열식이 정답? 절반만 맞습니다 (가열식·기화식·초음파 3종 비교)",
+      "youtube_url": "https://youtube.com/shorts/HFEO15uERFw",
+      "updated_at": "2026-12-10",
+      "total_price": 157700,
+      "status": "예약됨 (2026-12-11 18:00)",
+      "items": [
+        {
+          "item_code": "20-1",
+          "name": "르젠 듀웰 시그니처 1.5L 간편세척 가열식가습기 LZHD-D150",
+          "spec": "1.5L · 130W · 가열식",
+          "platform": "ohouse",
+          "price": 29800,
+          "affiliate_url": "https://ozip.me/OqWjhs4?af",
+          "goods_id": "4248885",
+          "note": "정가 109,000원(72%↓) · 무료배송",
+          "blog_url": null
+        },
+        {
+          "item_code": "20-2",
+          "name": "오아 스퀘어 에어워셔 온풍 자연기화식 가습기 3.5L OHM-080NV",
+          "spec": "3.5L · 400ml/h · 300W",
+          "platform": "ohouse",
+          "price": 98000,
+          "affiliate_url": "https://ozip.me/J58DcK7?af",
+          "goods_id": "3141878",
+          "note": "정가 199,000원(50%↓) · 무료배송",
+          "blog_url": null
+        },
+        {
+          "item_code": "20-3",
+          "name": "한경희생활과학 초음파 통세척 가습기 4L HAAN-HD700M",
+          "spec": "4L · 초음파",
+          "platform": "ohouse",
+          "price": 29900,
+          "affiliate_url": "https://ozip.me/OBfZkoX?af",
+          "goods_id": "3804206",
+          "note": "정가 49,900원(40%↓) · 무료배송",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 21,
+      "episode_title": "3만 원 이하 크리스마스 선물, 대상별 3선 (동료·부모님·연인)",
+      "youtube_url": "https://youtube.com/shorts/vUoKpqBFriU",
+      "updated_at": "2026-12-10",
+      "total_price": 61900,
+      "status": "예약됨 (2026-12-12 18:00)",
+      "items": [
+        {
+          "item_code": "21-1",
+          "name": "메르시앤코 네이처 캔들 소이캔들 라지자 대용량 향초 650ml",
+          "spec": "650ml · 7가지 향",
+          "platform": "ohouse",
+          "price": 19900,
+          "affiliate_url": "https://ozip.me/S4z2LAc?af",
+          "goods_id": "570559",
+          "note": "정가 39,900원(50%↓) · 배송 3,000원 선결제",
+          "blog_url": null
+        },
+        {
+          "item_code": "21-2",
+          "name": "쓰임 하트 시그널 크리스마스 에디션 머그 2P 세트",
+          "spec": "106×90mm · 2P",
+          "platform": "ohouse",
+          "price": 25900,
+          "affiliate_url": "https://ozip.me/k8OsyNh?af",
+          "goods_id": "1096152",
+          "note": "정가 36,000원(28%↓) · 무료배송",
+          "blog_url": null
+        },
+        {
+          "item_code": "21-3",
+          "name": "트렌데코 크리스마스 양모 펠트 미니 트리 조명 장식 4colors",
+          "spec": "32cm · 건전지식",
+          "platform": "ohouse",
+          "price": 16100,
+          "affiliate_url": "https://ozip.me/Ogde60u?af",
+          "goods_id": "204793",
+          "note": "정가 22,000원(26%↓) · 배송 3,000원",
+          "blog_url": null
+        }
+      ]
+    },
+    {
+      "episode_no": 22,
+      "episode_title": "12월 홈카페 아이템 3종, 다 합쳐도 3만 원대 (드리퍼·유리잔·쿠키틀)",
+      "youtube_url": "https://youtube.com/shorts/pmtGeVuudYI",
+      "updated_at": "2026-12-10",
+      "total_price": 32450,
+      "status": "예약됨 (2026-12-13 18:00)",
+      "items": [
+        {
+          "item_code": "22-1",
+          "name": "달소금 도자기 홈카페 용품 핸드 드립 커피 드리퍼 (14color)",
+          "spec": "도자기 · 14색",
+          "platform": "ohouse",
+          "price": 12000,
+          "affiliate_url": "https://ozip.me/pKxkclz?af",
+          "goods_id": "117863",
+          "note": "정가 15,000원(20%↓) · 배송 3,000원 선결제",
+          "blog_url": null
+        },
+        {
+          "item_code": "22-2",
+          "name": "모던하우스 소울카페 우드홀더 플리츠 내열 유리잔 500ml 2P",
+          "spec": "500ml · 2P · 내열유리",
+          "platform": "ohouse",
+          "price": 15500,
+          "affiliate_url": "https://ozip.me/ytoASH6?af",
+          "goods_id": "3266379",
+          "note": "무료배송",
+          "blog_url": null
+        },
+        {
+          "item_code": "22-3",
+          "name": "모던하우스 [크리스마스] 메리베이커리 트리 쿠키틀 10P 세트",
+          "spec": "10P · 스텐",
+          "platform": "ohouse",
+          "price": 4950,
+          "affiliate_url": "https://ozip.me/X0IJf2Y?af",
+          "goods_id": "3095074",
+          "note": "정가 6,900원(28%↓) · 무료배송",
           "blog_url": null
         }
       ]
